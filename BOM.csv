@@ -1,11 +1,12 @@
-Item,Part,Type,Qty,Unit_Price_INR,Vendor,Notes,Line_Total_INR
-1,1N4148 Diode (9 pcs needed for D1-D9),Part,9,1.05,Robu,Screenshot shows QTY 1 @ ₹1.05; PCB uses 9 diodes for matrix (D1-D9),9.450000000000001
-2,Seeed Studio XIAO MCU (ESP32 / RP2040 / SAMD21),Part,1,879.0,Robu,14-pin XIAO footprint on PCB,879.0
-3,"0.91"" SSD1306 I2C OLED Display",Part,1,221.0,Robu,Matches SCREEN header on PCB,221.0
-4,M3x16mm Screws (pack),Part,1,239.0,Robu,Enclosure fasteners,239.0
-5,M3x4mm Brass Heatset Inserts (pack),Part,1,91.0,Robu,Threaded chassis inserts,91.0
-6,Blank XDA Keycaps (1u) - Black (packs of 5),Part,2,132.0,Meckeys,2 packs = 10 caps for 9 switches,264.0
-7,Cherry MX RGB Switch - Black,Part,1,375.0,Meckeys,Check pack size vs 9 switches needed,375.0
-8,Top Cover,3D printed,1,201.0,Robu,3D printed top plate,201.0
-9,Bottom Cover,3D printed,1,371.0,Robu,3D printed bottom case,371.0
-10,PCB (Custom 2-layer),PCB,1,900.0,Robu,Custom PCB fabrication,900.0
+Part,Type,Quantity,Unit price (INR),Line total (INR),Link,Vendor,Funding,Notes
+1N4148 1W Zener Diode,Part,1,1.05,1.05,https://robu.in/product/1n4148-1w-zener-diode-pack-of-50/,Robu,Grant,
+Seeed Studio XIAO ESP32C3,Part,1,879.00,879.00,https://robu.in/product/seeed-studio-xiao-esp32c3-tiny-mcu-board-with-wi-fi-and-ble-battery-charge-supported-power-efficiency-and-rich-interface/,Robu,Grant,
+GoldenMorning 0.91 inch 128x32 Blue OLED Display Module with I2C,Part,1,221.00,221.00,https://robu.in/product/0-91-inch-128x32-i2c-iic-serial-blue-oled-lcd-display-module/,Robu,Grant,
+EasyMech M3x16mm HT Socket Button Head Cap Allen Bolt (25Pcs),Part,1,239.00,239.00,https://robu.in/product/easymech-ht-socket-button-head-cap-allen-bolt-m3-x-16-25-pcs/,Robu,Grant,
+M3x4 mm Brass Heat Set Threaded Round Insert Nut,Part,1,91.00,91.00,https://robu.in/product/m3-x-4-mm-brass-heat-set-knurl-threaded-round-insert-nut-25-pcs/,Robu,Grant,M3x5mm was not available
+Blank XDA Keycaps (1u) – Black,Part,2,132.00,264.00,https://meckeys.com/shop/accessories/keyboard-accessories/keycaps/blank/blank-xda-keycaps-1u/,MECKEYS,Grant,
+Cherry MX RGB Switch – Black RGB,Part,1,375.00,375.00,https://meckeys.com/shop/accessories/keyboard-accessories/key-switches/cherry-mx-rgb-switch/,MECKEYS,Grant,
+Top Cover,3D printed,1,201.00,201.00,https://robu.in/product/3d-printing-service1/,Robu,Grant,
+Bottom Cover,3D printed,1,371.00,371.00,https://robu.in/product/3d-printing-service1/,Robu,Grant,
+PCB,PCB,1,900.00,900.00,https://robu.in/product/online-pcb-manufacturing-service/,Robu,Grant,
+Total,,,,3542.05,,,,
