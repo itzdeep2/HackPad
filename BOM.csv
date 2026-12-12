@@ -1,10 +1,11 @@
-Item,Required Qty,Component Description,Sourcing / Part Notes
-1,1,Seeed Studio XIAO RP2040,Main Microcontroller Board (Unsoldered)
-2,1,"0.91"" SSD1306 OLED Display","128x32 Pixel Screen, I2C Interface (Pinout: GND-VCC-SCL-SDA)"
-4,9,MX-Style Mechanical Switches,Keyswitches of choice
-5,9,Blank XDA Keycaps,Black keycaps
-6,4,SK6812 MINI-E RGB LEDs,Reverse-mount addressable LEDs
-7,6,M3x16mm Screws,Enclosure fasteners
-8,6,M3x5x4mm Heatset Inserts,Brass threaded chassis inserts
-9,9,1N4148 Diodes,Through-hole matrix diodes (Unused in direct pin layout)
-10,1,Soldering Iron Station,Required for assembly (Target temperature: 320°C - 350°C)
+Item,Part,Type,Qty,Unit_Price_INR,Vendor,Notes,Line_Total_INR
+1,1N4148 Diode (9 pcs needed for D1-D9),Part,9,1.05,Robu,Screenshot shows QTY 1 @ ₹1.05; PCB uses 9 diodes for matrix (D1-D9),9.450000000000001
+2,Seeed Studio XIAO MCU (ESP32 / RP2040 / SAMD21),Part,1,879.0,Robu,14-pin XIAO footprint on PCB,879.0
+3,"0.91"" SSD1306 I2C OLED Display",Part,1,221.0,Robu,Matches SCREEN header on PCB,221.0
+4,M3x16mm Screws (pack),Part,1,239.0,Robu,Enclosure fasteners,239.0
+5,M3x4mm Brass Heatset Inserts (pack),Part,1,91.0,Robu,Threaded chassis inserts,91.0
+6,Blank XDA Keycaps (1u) - Black (packs of 5),Part,2,132.0,Meckeys,2 packs = 10 caps for 9 switches,264.0
+7,Cherry MX RGB Switch - Black,Part,1,375.0,Meckeys,Check pack size vs 9 switches needed,375.0
+8,Top Cover,3D printed,1,201.0,Robu,3D printed top plate,201.0
+9,Bottom Cover,3D printed,1,371.0,Robu,3D printed bottom case,371.0
+10,PCB (Custom 2-layer),PCB,1,900.0,Robu,Custom PCB fabrication,900.0
