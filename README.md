@@ -4,12 +4,9 @@ A small 9-key macropad that I designed as part of my Hack Club hardware project.
 
 I wanted to build my own macropad instead of buying one, so I worked on the PCB, case, and firmware separately. This repository contains the files for the project.
 
-[![Built with Hack Club](https://assets.hackclub.com/badge.svg)](https://hackclub.com/)
+[![Built with Hack Club](https://hackclub.com/assets/hackClubLogoRed.svg?dpl=dpl_CQGn6LyKfXLdmCgbW3HM4Ux6qqpL)](https://hackclub.com/)
 
 ## Preview
-
-### Final design
-![HackPad assembled](Screenshot/assembled.png)
 
 ### PCB
 ![HackPad PCB](Screenshot/pcb.png)
@@ -18,7 +15,11 @@ I wanted to build my own macropad instead of buying one, so I worked on the PCB,
 ![HackPad schematic](Screenshot/schematic.png)
 
 ### Case design
-![HackPad case](Screenshot/case.png)
+![HackPad case](Screenshot/top.png)
+![HackPad case](Screenshot/bottom.png)
+
+### Screw
+![HackPad case](Screenshot/screw.png)
 
 ## Features
 
